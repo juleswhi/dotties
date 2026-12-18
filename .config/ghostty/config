@@ -1,0 +1,5 @@
+font-size = 20
+theme = Miasma
+background-opacity = 0.4
+command = ~/.scripts/tmux-attach-script.sh
+confirm-close-surface = false
